@@ -1,6 +1,6 @@
 # Retail-Product-Return-Prediction-using-Artificial-Neural-Networks-ANN-
 Retail Product Return Prediction using Artificial Neural Networks (ANN) to predict product returns and optimize retail business operations.
-# 🛒 Retail Product Return Prediction using Artificial Neural Networks (ANN)
+#  Retail Product Return Prediction using Artificial Neural Networks (ANN)
 
 ##  Project Overview
 The **Retail Product Return Prediction** project uses Artificial Neural Networks (ANN) to predict whether a retail product is likely to be returned by a customer.
